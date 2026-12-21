@@ -4,6 +4,7 @@ import csv
 
 from . import app, db
 
+
 @app.cli.command('load_opinions')
 def load_opinions_command():
     """Функция загрузки мнений в базу данных."""
